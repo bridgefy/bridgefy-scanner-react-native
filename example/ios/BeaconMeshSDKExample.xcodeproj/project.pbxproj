@@ -3,23 +3,55 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 54;
+	objectVersion = 70;
 	objects = {
 
 /* Begin PBXBuildFile section */
 		0C80B921A6F3F58F76C31292 /* libPods-BeaconMeshSDKExample.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-BeaconMeshSDKExample.a */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		23E8427530BF6468006E0D82 /* BeaconMesh in Frameworks */ = {isa = PBXBuildFile; productRef = 23E8427430BF6468006E0D82 /* BeaconMesh */; };
+		23EC42FB30C0940C0081DFE2 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 23EC42FA30C0940C0081DFE2 /* WidgetKit.framework */; };
+		23EC42FD30C0940C0081DFE2 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 23EC42FC30C0940C0081DFE2 /* SwiftUI.framework */; };
+		23EC430A30C0940D0081DFE2 /* BridgefyExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 23EC42F930C0940C0081DFE2 /* BridgefyExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		23EC431B30C097C40081DFE2 /* BeaconMesh in Frameworks */ = {isa = PBXBuildFile; productRef = 23EC431A30C097C40081DFE2 /* BeaconMesh */; };
 		57FD23016AC8AB054ABB167E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
 		6B74F50C2F95A2C50071A651 /* BeaconMesh in Frameworks */ = {isa = PBXBuildFile; productRef = 6B74F50B2F95A2C50071A651 /* BeaconMesh */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		23EC430830C0940D0081DFE2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 83CBB9F71A601CBA00E9B192 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 23EC42F830C0940C0081DFE2;
+			remoteInfo = BridgefyExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		23EC430B30C0940D0081DFE2 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				23EC430A30C0940D0081DFE2 /* BridgefyExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
 		13B07F961A680F5B00A75B9A /* BeaconMeshSDKExample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BeaconMeshSDKExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = BeaconMeshSDKExample/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = BeaconMeshSDKExample/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = BeaconMeshSDKExample/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		23EC42F930C0940C0081DFE2 /* BridgefyExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BridgefyExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		23EC42FA30C0940C0081DFE2 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		23EC42FC30C0940C0081DFE2 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 		3B4392A12AC88292D35C810B /* Pods-BeaconMeshSDKExample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BeaconMeshSDKExample.debug.xcconfig"; path = "Target Support Files/Pods-BeaconMeshSDKExample/Pods-BeaconMeshSDKExample.debug.xcconfig"; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-BeaconMeshSDKExample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BeaconMeshSDKExample.release.xcconfig"; path = "Target Support Files/Pods-BeaconMeshSDKExample/Pods-BeaconMeshSDKExample.release.xcconfig"; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-BeaconMeshSDKExample.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-BeaconMeshSDKExample.a"; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -28,6 +60,20 @@
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		23EC430E30C0940D0081DFE2 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 23EC42F830C0940C0081DFE2 /* BridgefyExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		23EC42FE30C0940C0081DFE2 /* Bridgefy */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (23EC430E30C0940D0081DFE2 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = Bridgefy; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
 /* Begin PBXFrameworksBuildPhase section */
 		13B07F8C1A680F5B00A75B9A /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
@@ -35,6 +81,17 @@
 			files = (
 				0C80B921A6F3F58F76C31292 /* libPods-BeaconMeshSDKExample.a in Frameworks */,
 				6B74F50C2F95A2C50071A651 /* BeaconMesh in Frameworks */,
+				23E8427530BF6468006E0D82 /* BeaconMesh in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		23EC42F630C0940C0081DFE2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				23EC42FD30C0940C0081DFE2 /* SwiftUI.framework in Frameworks */,
+				23EC42FB30C0940C0081DFE2 /* WidgetKit.framework in Frameworks */,
+				23EC431B30C097C40081DFE2 /* BeaconMesh in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -58,6 +115,8 @@
 			children = (
 				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
 				5DCACB8F33CDC322A6C60F78 /* libPods-BeaconMeshSDKExample.a */,
+				23EC42FA30C0940C0081DFE2 /* WidgetKit.framework */,
+				23EC42FC30C0940C0081DFE2 /* SwiftUI.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -74,6 +133,7 @@
 			children = (
 				13B07FAE1A68108700A75B9A /* BeaconMeshSDKExample */,
 				832341AE1AAA6A7D00B99B32 /* Libraries */,
+				23EC42FE30C0940C0081DFE2 /* Bridgefy */,
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
@@ -87,6 +147,7 @@
 			isa = PBXGroup;
 			children = (
 				13B07F961A680F5B00A75B9A /* BeaconMeshSDKExample.app */,
+				23EC42F930C0940C0081DFE2 /* BridgefyExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -114,15 +175,43 @@
 				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
 				00EEFC60759A1932668264C0 /* [CP] Embed Pods Frameworks */,
 				E235C05ADACE081382539298 /* [CP] Copy Pods Resources */,
+				23EC430B30C0940D0081DFE2 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				23EC430930C0940D0081DFE2 /* PBXTargetDependency */,
+			);
+			name = BeaconMeshSDKExample;
+			packageProductDependencies = (
+				23E8427430BF6468006E0D82 /* BeaconMesh */,
+			);
+			productName = BeaconMeshSDKExample;
+			productReference = 13B07F961A680F5B00A75B9A /* BeaconMeshSDKExample.app */;
+			productType = "com.apple.product-type.application";
+		};
+		23EC42F830C0940C0081DFE2 /* BridgefyExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 23EC430F30C0940D0081DFE2 /* Build configuration list for PBXNativeTarget "BridgefyExtension" */;
+			buildPhases = (
+				23EC42F530C0940C0081DFE2 /* Sources */,
+				23EC42F630C0940C0081DFE2 /* Frameworks */,
+				23EC42F730C0940C0081DFE2 /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
-			name = BeaconMeshSDKExample;
-			productName = BeaconMeshSDKExample;
-			productReference = 13B07F961A680F5B00A75B9A /* BeaconMeshSDKExample.app */;
-			productType = "com.apple.product-type.application";
+			fileSystemSynchronizedGroups = (
+				23EC42FE30C0940C0081DFE2 /* Bridgefy */,
+			);
+			name = BridgefyExtension;
+			packageProductDependencies = (
+				23EC431A30C097C40081DFE2 /* BeaconMesh */,
+			);
+			productName = BridgefyExtension;
+			productReference = 23EC42F930C0940C0081DFE2 /* BridgefyExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -130,10 +219,14 @@
 		83CBB9F71A601CBA00E9B192 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
+				LastSwiftUpdateCheck = 2720;
 				LastUpgradeCheck = 1210;
 				TargetAttributes = {
 					13B07F861A680F5B00A75B9A = {
 						LastSwiftMigration = 1120;
+					};
+					23EC42F830C0940C0081DFE2 = {
+						CreatedOnToolsVersion = 27.2;
 					};
 				};
 			};
@@ -147,13 +240,14 @@
 			);
 			mainGroup = 83CBB9F61A601CBA00E9B192;
 			packageReferences = (
-				6B74F50A2F95A2C50071A651 /* XCRemoteSwiftPackageReference "BeaconMeshSDK-iOS" */,
+				23E8427330BF6468006E0D82 /* XCRemoteSwiftPackageReference "BeaconMeshSDK-iOS" */,
 			);
 			productRefGroup = 83CBBA001A601CBA00E9B192 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				13B07F861A680F5B00A75B9A /* BeaconMeshSDKExample */,
+				23EC42F830C0940C0081DFE2 /* BridgefyExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -166,6 +260,13 @@
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				57FD23016AC8AB054ABB167E /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		23EC42F730C0940C0081DFE2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -196,9 +297,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-BeaconMeshSDKExample/Pods-BeaconMeshSDKExample-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-BeaconMeshSDKExample/Pods-BeaconMeshSDKExample-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -235,9 +340,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-BeaconMeshSDKExample/Pods-BeaconMeshSDKExample-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Copy Pods Resources";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-BeaconMeshSDKExample/Pods-BeaconMeshSDKExample-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -255,7 +364,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		23EC42F530C0940C0081DFE2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		23EC430930C0940D0081DFE2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 23EC42F830C0940C0081DFE2 /* BridgefyExtension */;
+			targetProxy = 23EC430830C0940D0081DFE2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		13B07F941A680F5B00A75B9A /* Debug */ = {
@@ -268,7 +392,7 @@
 				DEVELOPMENT_TEAM = XA3M44FE67;
 				ENABLE_BITCODE = NO;
 				INFOPLIST_FILE = BeaconMeshSDKExample/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -296,7 +420,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = XA3M44FE67;
 				INFOPLIST_FILE = BeaconMeshSDKExample/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -311,6 +435,97 @@
 				PRODUCT_NAME = BeaconMeshSDKExample;
 				SWIFT_VERSION = 5.0;
 				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		23EC430C30C0940D0081DFE2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = XA3M44FE67;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Bridgefy/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Bridgefy;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = beaconmesh.reactnative.example.Bridgefy;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		23EC430D30C0940D0081DFE2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = XA3M44FE67;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Bridgefy/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Bridgefy;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = beaconmesh.reactnative.example.Bridgefy;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
@@ -472,6 +687,15 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		23EC430F30C0940D0081DFE2 /* Build configuration list for PBXNativeTarget "BridgefyExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				23EC430C30C0940D0081DFE2 /* Debug */,
+				23EC430D30C0940D0081DFE2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "BeaconMeshSDKExample" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -484,6 +708,14 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
+		23E8427330BF6468006E0D82 /* XCRemoteSwiftPackageReference "BeaconMeshSDK-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/bridgefy/BeaconMeshSDK-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.12;
+			};
+		};
 		6B74F50A2F95A2C50071A651 /* XCRemoteSwiftPackageReference "BeaconMeshSDK-iOS" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/bridgefy/BeaconMeshSDK-iOS";
@@ -495,6 +727,16 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		23E8427430BF6468006E0D82 /* BeaconMesh */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 23E8427330BF6468006E0D82 /* XCRemoteSwiftPackageReference "BeaconMeshSDK-iOS" */;
+			productName = BeaconMesh;
+		};
+		23EC431A30C097C40081DFE2 /* BeaconMesh */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 23E8427330BF6468006E0D82 /* XCRemoteSwiftPackageReference "BeaconMeshSDK-iOS" */;
+			productName = BeaconMesh;
+		};
 		6B74F50B2F95A2C50071A651 /* BeaconMesh */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = 6B74F50A2F95A2C50071A651 /* XCRemoteSwiftPackageReference "BeaconMeshSDK-iOS" */;

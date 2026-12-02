@@ -66,7 +66,7 @@ public final class BeaconMeshManager: NSObject {
 
             Task {
                 do {
-                    try await client.start(userId: uuid)
+                    try await client.start(userId: uuid, supportsBackgroundScanning: true)
                     DispatchQueue.main.async { completion(nil) }
                 } catch {
                     DispatchQueue.main.async { completion(error as NSError) }
