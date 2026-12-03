@@ -63,7 +63,7 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		23EC430E30C0940D0081DFE2 /* PBXFileSystemSynchronizedBuildFileExceptionSet */ = {
+		23EC430E30C0940D0081DFE2 /* Exceptions for "Bridgefy" folder in "BridgefyExtension" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
@@ -73,7 +73,18 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		23EC42FE30C0940C0081DFE2 /* Bridgefy */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (23EC430E30C0940D0081DFE2 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (); path = Bridgefy; sourceTree = "<group>"; };
+		23EC42FE30C0940C0081DFE2 /* Bridgefy */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				23EC430E30C0940D0081DFE2 /* Exceptions for "Bridgefy" folder in "BridgefyExtension" target */,
+			);
+			explicitFileTypes = {
+			};
+			explicitFolders = (
+			);
+			path = Bridgefy;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -300,13 +311,9 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-BeaconMeshSDKExample/Pods-BeaconMeshSDKExample-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
-			inputPaths = (
-			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-BeaconMeshSDKExample/Pods-BeaconMeshSDKExample-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -343,13 +350,9 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-BeaconMeshSDKExample/Pods-BeaconMeshSDKExample-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
-			inputPaths = (
-			);
 			name = "[CP] Copy Pods Resources";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-BeaconMeshSDKExample/Pods-BeaconMeshSDKExample-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
